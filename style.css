@@ -1,0 +1,154 @@
+/* Stiilid kogu kehaosale */
+body {
+    font-family: Arial, sans-serif; /* Määra lehe fonditüüp */
+    margin: 0; /* Eemalda vaikimisi tühimikud lehe ümbert */
+    line-height: 1.6; /* Määra reavahe */
+    background-color: #f4f4f4; /* Määra lehe taustavärv */
+    color: #333; /* Määra lehe põhitesti värv */
+}
+
+/* Päise stiilid */
+.header {
+    background: #333; /* Päise taustavärv */
+    color: #fff; /* Päise tekstivärv */
+    padding: 1em 2em; /* Päise sisemised tühimikud */
+    display: flex; /* Muuda sisu paigutuse paindlikuks (Flexbox) */
+    justify-content: space-between; /* Joonda elemendid päises ühtlaselt */
+    align-items: center; /* Joonda elemendid vertikaalselt keskele */
+    position: sticky; /* Jätab päise lehel kerides nähtavale */
+    top: 0; /* Määrab päise asukoha lehe ülaservas */
+    z-index: 100; /* Tagab, et päis on alati teiste elementide peal */
+}
+
+/* Logo stiil */
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Navigatsiooni menüü stiil */
+.main-nav {
+    display: flex;
+    gap: 1.5em; /* Vahe nuppude vahel */
+}
+
+/* Navigeerimisnuppude lingi stiil */
+.main-nav a {
+    color: #fff;
+    text-decoration: none; /* Eemalda allakriipsutus */
+    text-transform: uppercase; /* Muuda tekst suurtähtedeks */
+    font-weight: bold;
+}
+
+/* Kasutaja nuppude stiil (LOO KONTO, SISENE) */
+.user-buttons {
+    display: flex;
+    gap: 0.5em;
+}
+
+/* Nuppude stiilid (nt "LOO KONTO", "SAADA") */
+.btn {
+    background-color: #f44336;
+    color: #fff;
+    border: none;
+    padding: 0.7em 1.2em;
+    cursor: pointer; /* Kursor muutub nupule minnes osutavaks */
+    text-transform: uppercase;
+}
+
+/* Põhilehe konteineri stiil */
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 2em auto; /* Joondab konteineri lehe keskele */
+    gap: 2em; /* Vahe sisuosa ja külgpaneeli vahel */
+}
+
+/* Peamise sisuosa (main) stiil */
+.main-content {
+    flex: 3; /* Annab sisuosale 3/4 laiusest */
+}
+
+/* Iga sektsiooni stiil (nt #avaleht, #firmast) */
+.content-section {
+    background: #fff;
+    padding: 2em;
+    margin-bottom: 2em;
+    border-radius: 5px;
+}
+
+/* Pildigalerii stiil */
+.image-gallery {
+    display: flex;
+    gap: 1em;
+    margin-top: 1em;
+}
+
+.image-gallery img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Kontaktvormi stiil */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.8em;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+/* Parempoolse külgpaneeli stiil */
+.sidebar {
+    flex: 1; /* Annab külgpaneelile 1/4 laiusest */
+    background: #333;
+    color: #fff;
+    padding: 1.5em;
+    border-radius: 5px;
+}
+
+.sidebar ul {
+    list-style: none; /* Eemalda täpid listi eest */
+    padding: 0;
+}
+
+.sidebar a {
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px dotted #fff;
+}
+
+/* Jaluse stiil */
+.footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1.5em 0;
+}
+
+/* Meediapäring mobiilseadmete jaoks */
+@media (max-width: 768px) {
+    /* Muuda päise paigutus mobiilivaates */
+    .header {
+        flex-direction: column; /* Laota elemendid vertikaalselt */
+        gap: 1em;
+    }
+    .main-nav, .user-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+    /* Muuda konteineri paigutus mobiilivaates */
+    .container {
+        flex-direction: column;
+    }
+    /* Muuda pildigalerii paigutus mobiilivaates */
+    .image-gallery {
+        flex-direction: column;
+    }
+}
